@@ -1,0 +1,48 @@
+# Build output
+build/
+out/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+!CMakeLists.txt
+
+# Qt autogen
+*_autogen/
+
+# IDE
+.idea/
+.vs/
+.vscode/
+*.user
+*.pro.user*
+
+# Compiled objects
+*.o
+*.obj
+*.exe
+!DeepSeekMonitor.exe
+
+# Libraries
+*.dll
+*.so
+*.dylib
+
+# Debug logs
+*.log
+debug*.txt
+
+# Temp files
+*.bak
+test_*
+!test_*.cpp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ninja
+.ninja_*
+*.ninja
